@@ -44,5 +44,5 @@ require 'php/entete.php';
     <p>Téléphone : <?= $a['afficher_telephone'] ? e($a['telephone'] ?: 'non renseigné') : 'non communiqué' ?></p>
     <p>Bio : <?= e($a['bio'] ?: '-') ?></p>
 <?php endif; ?>
-<p><a href="index.php">Retour à l'accueil</a></p>
+<p><a href="index.php">Retour à l'accueil aa</a></p>
 <?php require 'php/pied.php'; ?>
