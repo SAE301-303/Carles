@@ -9,7 +9,7 @@ $utilisateur = utilisateur_connecte();
 </head>
 <body>
 <nav>
-    <a href="index.php">Accueil ?</a> |
+    <a href="index.php">Accueil</a> |
     <?php if ($utilisateur): ?>
         <a href="publier.php">Proposer un trajet</a> |
         <a href="mes-annonces.php">Mes annonces</a> |
